@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 RUN apk add --no-cache ca-certificates curl
 ARG SPARK_TUNNEL_URL=https://webhost.photonspark.com/api/v1/downloads/spark-tunnel/linux/amd64?version=0.3.0
 ARG SPARK_TUNNEL_SHA256=145980a8d1008eb3aa92bcf9d54340820fc241f99194a5729857d963e543d5a4
